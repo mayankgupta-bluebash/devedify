@@ -4,8 +4,9 @@ import { useEffect } from 'react';
 import Header from '../components/Header';
 import Hero from '../components/Hero';
 import Features from '../components/Features';
-import Testimonials from '../components/Testimonials';
 import CoursesPreview from '../components/CoursesPreview';
+import Instructors from '../components/Instructors';
+import Testimonials from '../components/Testimonials';
 import CTA from '../components/CTA';
 import Footer from '../components/Footer';
 
@@ -107,6 +108,7 @@ export default function Home() {
         <Hero />
         <Features />
         <CoursesPreview />
+        <Instructors />
         <Testimonials />
         <CTA />
       </main>
